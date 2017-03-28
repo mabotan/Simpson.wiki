@@ -11,5 +11,7 @@ _This week we will develop the game to follow the requirement, edit some code or
 
 ***
 58130500218 Thanarat Singsawasd
+* make a video presentation
+* make a DVD case game cover 
 
 ***
