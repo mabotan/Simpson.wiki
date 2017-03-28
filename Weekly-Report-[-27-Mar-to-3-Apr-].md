@@ -13,6 +13,7 @@ _This week we will develop the game to follow the requirement, edit some code or
 * do the rebounding method
 * do the random motion method
 
+
 ***
 **58130500218 Thanarat Singsawasd**
 * make a video presentation
