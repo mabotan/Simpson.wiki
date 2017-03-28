@@ -23,7 +23,7 @@
 
 
 ### 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
-* String is immutable.
+* String is immutable. It's a message in String cannot change. In String s1 and String s2 are difference object so, it will difference.
 
 
 ### 8. What is the difference between the “==” operator and the “equals” method?
