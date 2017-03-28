@@ -46,4 +46,4 @@
 
 
 ### 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
-* It’s general method such as add, remove, isEmpty or contain , Let another class implement.
+* Basic Interface is general method such as add, remove, isEmpty or contain , Let another class implement.
