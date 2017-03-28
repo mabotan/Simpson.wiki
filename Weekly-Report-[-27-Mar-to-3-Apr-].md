@@ -4,13 +4,13 @@ _This week we will develop the game to follow the requirement, edit some code or
 
 
 ***
-56130500261 Kanokrat Lertpakdeewong
+**56130500261 Kanokrat Lertpakdeewong**
 
 ***
-56130500266 Natthawan Phupanyai
+**56130500266 Natthawan Phupanyai**
 
 ***
-58130500218 Thanarat Singsawasd
+**58130500218 Thanarat Singsawasd**
 * make a video presentation
 * make a DVD case game cover 
 
